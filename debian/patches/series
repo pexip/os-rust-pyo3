@@ -1,7 +1,5 @@
-disable-dll
 relax-inventory
 relax-jiff
-relax-ordered-float
 fix-test-feature-requirements
 skip-flaky-test
-older-memoffset
+drop-dll

@@ -2,7 +2,7 @@ Index: pyo3/src/conversions/chrono_tz.rs
 ===================================================================
 --- pyo3.orig/src/conversions/chrono_tz.rs
 +++ pyo3/src/conversions/chrono_tz.rs
-@@ -75,7 +75,7 @@ impl FromPyObject<'_, '_> for Tz {
+@@ -85,7 +85,7 @@ impl FromPyObject<'_, '_> for Tz {
      }
  }
  
@@ -23,4 +23,4 @@ Index: pyo3/src/conversions/ordered_float.rs
 +#[cfg(all(test, feature="macros"))]
  mod test_ordered_float {
      use super::*;
-     use crate::ffi::c_str;
+     use crate::types::dict::IntoPyDict;

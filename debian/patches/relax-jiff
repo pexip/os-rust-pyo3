@@ -10,7 +10,7 @@ Index: pyo3/Cargo.toml
      "lock_api",
      "num-bigint",
      "num-complex",
-@@ -408,11 +407,6 @@ optional = true
+@@ -405,11 +404,6 @@ optional = true
  version = "0.3.2"
  optional = true
  

@@ -2,7 +2,7 @@ Index: pyo3/src/buffer.rs
 ===================================================================
 --- pyo3.orig/src/buffer.rs
 +++ pyo3/src/buffer.rs
-@@ -934,7 +934,7 @@ mod tests {
+@@ -969,7 +969,7 @@ mod tests {
          });
      }
  
@@ -11,9 +11,9 @@ Index: pyo3/src/buffer.rs
      fn test_array_buffer() {
          Python::attach(|py| {
              let array = py
-@@ -990,5 +990,5 @@ mod tests {
- 
-             assert_eq!(buffer.to_fortran_vec(py).unwrap(), [10.0, 11.0, 12.0, 13.0]);
+@@ -1043,5 +1043,5 @@ mod tests {
+             assert_eq!(typed.format().to_str().unwrap(), "B");
+             assert_eq!(typed.shape(), [5]);
          });
 -    }
 +    }*/
