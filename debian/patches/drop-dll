@@ -1,0 +1,12 @@
+Index: pyo3/Cargo.toml
+===================================================================
+--- pyo3.orig/Cargo.toml
++++ pyo3/Cargo.toml
+@@ -151,7 +151,6 @@ full = [
+     "time",
+     "uuid",
+ ]
+-generate-import-lib = ["pyo3-ffi/generate-import-lib"]
+ macros = ["pyo3-macros"]
+ multiple-pymethods = [
+     "inventory",

@@ -1,3 +1,20 @@
+rust-pyo3 (0.28.2-2) unstable; urgency=medium
+
+  * Team upload.
+  * Drop the ordered-float 4 downgrade patch so pyo3 uses upstream's
+    ordered-float 5 dependency for the ordered-float transition.
+  * Mark the generated all-features and nightly autopkgtests as broken because
+    they require Rust nightly and fail to link Python symbols on stable Rust.
+  * Package pyo3 0.28.2 from crates.io using debcargo 2.8.3
+
+ -- Michele Cane <michele.cane@proton.me>  Sun, 26 Jul 2026 14:41:07 -0500
+
+rust-pyo3 (0.28.2-1) unstable; urgency=medium
+
+  * Package pyo3 0.28.2 from crates.io using debcargo 2.8.1
+
+ -- Jelmer Vernooĳ <jelmer@debian.org>  Mon, 16 Mar 2026 11:54:00 +0000
+
 rust-pyo3 (0.27.2-2+pexip25u1) pexip-trixie; urgency=medium
 
   * New upstream release
