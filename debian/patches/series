@@ -6,3 +6,5 @@ drop-dll
 pexip-relax-uuid.patch
 pexip-relax-time.patch
 pexip-relax-bytes.patch
+pexip-relax-hashbrown.patch
+pexip-relax-ordered-float.patch

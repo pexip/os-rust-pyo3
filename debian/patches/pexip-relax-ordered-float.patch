@@ -1,0 +1,11 @@
+--- rust-pyo3.orig/Cargo.toml
++++ rust-pyo3/Cargo.toml
+@@ -430,7 +430,7 @@ optional = true
+ version = "1.21"
+ 
+ [dependencies.ordered-float]
+-version = "5.0.0"
++version = "4.2.2"
+ optional = true
+ default-features = false
+ 
